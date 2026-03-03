@@ -2,6 +2,9 @@ services:
   wireguard:
     image: linuxserver/wireguard:latest
     container_name: wireguard
+    dns:
+      - 1.1.1.1
+      - 8.8.8.8
     cap_add:
       - NET_ADMIN
       - SYS_MODULE
